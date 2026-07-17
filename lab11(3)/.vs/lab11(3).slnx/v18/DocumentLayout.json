@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab11(3)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECE99CF-7A2C-40A7-83F2-7A3D875F099A}|lab11(3)\\lab11(3).vcxproj|C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab11(3)\\lab11(3)\\lab11(3).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1ECE99CF-7A2C-40A7-83F2-7A3D875F099A}|lab11(3)\\lab11(3).vcxproj|solutionrelative:lab11(3)\\lab11(3).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab11(2)\\lab11(2)\\lab11(2).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\Lab11(1)\\Lab11(1)\\Lab11(1).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab11(2).cpp",
+              "DocumentMoniker": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab11(2)\\lab11(2)\\lab11(2).cpp",
+              "RelativeDocumentMoniker": "..\\lab11(2)\\lab11(2)\\lab11(2).cpp",
+              "ToolTip": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab11(2)\\lab11(2)\\lab11(2).cpp",
+              "RelativeToolTip": "..\\lab11(2)\\lab11(2)\\lab11(2).cpp",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAYwHQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-26T16:59:00.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lab11(1).cpp",
+              "DocumentMoniker": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\Lab11(1)\\Lab11(1)\\Lab11(1).cpp",
+              "RelativeDocumentMoniker": "..\\Lab11(1)\\Lab11(1)\\Lab11(1).cpp",
+              "ToolTip": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\Lab11(1)\\Lab11(1)\\Lab11(1).cpp",
+              "RelativeToolTip": "..\\Lab11(1)\\Lab11(1)\\Lab11(1).cpp",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAmwGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-26T16:50:45.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab11(3).cpp",
+              "DocumentMoniker": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab11(3)\\lab11(3)\\lab11(3).cpp",
+              "RelativeDocumentMoniker": "lab11(3)\\lab11(3).cpp",
+              "ToolTip": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab11(3)\\lab11(3)\\lab11(3).cpp",
+              "RelativeToolTip": "lab11(3)\\lab11(3).cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-26T16:43:27.961Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

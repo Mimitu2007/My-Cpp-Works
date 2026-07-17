@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3D19FB8-8D70-4285-A6FF-2A3138DC4C82}|lab10\\lab10.vcxproj|C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab10\\lab10\\lab10.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B3D19FB8-8D70-4285-A6FF-2A3138DC4C82}|lab10\\lab10.vcxproj|solutionrelative:lab10\\lab10.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab10.cpp",
+              "DocumentMoniker": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab10\\lab10\\lab10.cpp",
+              "RelativeDocumentMoniker": "lab10\\lab10.cpp",
+              "ToolTip": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab10\\lab10\\lab10.cpp",
+              "RelativeToolTip": "lab10\\lab10.cpp",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwFYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-25T13:30:03.685Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab5(2)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56E9F8CA-0B4B-4776-ADB9-3F11294B7621}|lab5(2)\\lab5(2).vcxproj|C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab5(2)\\lab5(2)\\lab5(2).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{56E9F8CA-0B4B-4776-ADB9-3F11294B7621}|lab5(2)\\lab5(2).vcxproj|solutionrelative:lab5(2)\\lab5(2).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab5(2).cpp",
+              "DocumentMoniker": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab5(2)\\lab5(2)\\lab5(2).cpp",
+              "RelativeDocumentMoniker": "lab5(2)\\lab5(2).cpp",
+              "ToolTip": "C:\\Users\\mimit\\OneDrive\\Desktop\\lab1(1)\\lab5(2)\\lab5(2)\\lab5(2).cpp",
+              "RelativeToolTip": "lab5(2)\\lab5(2).cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-15T09:38:00.6Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

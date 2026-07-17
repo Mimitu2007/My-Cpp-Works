@@ -1,0 +1,5 @@
+﻿  lab6(3).cpp
+C:\Users\mimit\OneDrive\Desktop\lab1(1)\lab6(3)\lab6(3)\lab6(3).cpp(11,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\mimit\OneDrive\Desktop\lab1(1)\lab6(3)\lab6(3)\lab6(3).cpp(24,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\mimit\OneDrive\Desktop\lab1(1)\lab6(3)\lab6(3)\lab6(3).cpp(68,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  lab6(3).vcxproj -> C:\Users\mimit\OneDrive\Desktop\lab1(1)\lab6(3)\x64\Debug\lab6(3).exe

@@ -1,0 +1,7 @@
+﻿  lab6(1).cpp
+C:\Users\mimit\OneDrive\Desktop\lab1(1)\lab6(1)\lab6(1)\lab6(1).cpp(23,19): warning C4244: инициализация: преобразование "_Rep" в "unsigned int", возможна потеря данных
+C:\Users\mimit\OneDrive\Desktop\lab1(1)\lab6(1)\lab6(1)\lab6(1).cpp(23,19): warning C4244:         with
+C:\Users\mimit\OneDrive\Desktop\lab1(1)\lab6(1)\lab6(1)\lab6(1).cpp(23,19): warning C4244:         [
+C:\Users\mimit\OneDrive\Desktop\lab1(1)\lab6(1)\lab6(1)\lab6(1).cpp(23,19): warning C4244:             _Rep=std::chrono::system_clock::rep
+C:\Users\mimit\OneDrive\Desktop\lab1(1)\lab6(1)\lab6(1)\lab6(1).cpp(23,19): warning C4244:         ]
+  lab6(1).vcxproj -> C:\Users\mimit\OneDrive\Desktop\lab1(1)\lab6(1)\x64\Debug\lab6(1).exe
